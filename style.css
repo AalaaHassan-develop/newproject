@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.6;
+  background-image: url(img/d73ecbca-1885-4663-bdfb-19e7e4a0db96.jpg);
+  background-size: contain;
+}
+:root {
+  --main-color: #b5d3e7;    
+  --secondary-color: #cc462e;
+  --wc: #ffffff;
+  --pc:rgb(4, 3, 56);
+   
+}
+.container{
+    padding-left: 100px;
+    padding-right: 100px;
+    color: var(--wc);
+}
+header nav{
+   padding-top: 40px;
+    display: flex;
+    justify-content:space-between ;
+}
+nav .logo{
+    color: var(--wc);
+
+}
+nav .nav-bar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+nav .nav-bar ul li{
+    display: inline-block;
+}
+nav .nav-bar ul li a{
+    text-decoration: none;
+    color: var(--wc);
+    font-weight: 400;
+    display: inline-block;
+    transition: 0.3s;
+}
+nav .nav-bar ul li .butn{
+    border: solid 2px var(--wc);
+    border-radius: 15px 15px 15px 0;
+    padding: 10px;
+    display: inline-block;
+}
+nav .nav-bar ul li a:hover {
+    transform: scale(1.2);
+}
+nav .nav-bar ul li .butn:hover{
+    background: var(--secondary-color) ;
+}
+.hero-section {
+    padding-top: 100px;
+
+}
+.hero-section h1{
+    font-weight: 600;
+    font-size: 48px;
+}
+.hero-section .hero {
+    padding-bottom: 100px;
+}
+.hero-section .hero-form form{
+    display: flex;
+    gap: 25px;
+    margin-bottom: 300px;
+}
+.hero-section .hero-form input{
+    padding: 12px 15px;
+    border: none;
+    border-radius: 25px;
+    width: 250px;
+    font-size: 14px;
+    
+}
+.hero-section .hero-form input::placeholder{
+    color: var(--main-color);
+}
+.hero-section .hero-form .btn{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px 25px 25px 0;
+    background: var(--secondary-color);
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero-section .hero-form .btn:hover{
+    transform: scale(1.2);
+}
+/*start about-sec*/
+#section{
+    margin-top: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    
+}
+#section .parent .About-heading {
+    color: rgb(4, 3, 56);
+    width: 100%;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+#section .parent .card {
+    width: 280px;
+    background-color: var(--wc);
+    display: inline-block;
+    border-radius: 25px;
+    padding: 20px;
+    color: var(--main-color);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    align-content: center;
+    text-align: center;
+    margin-bottom: 80px;
+    
+}
+#section .parent .card i{
+    color: var(--pc);
+    font-size: 40px;
+}
+#section .parent .card h2{
+    color:darkmagenta;
+}
+#section .parent .card p{
+    font-size: 14px;
+}
+/*endaboutusSec*/
+/*startMembership*/
+/* ---- Membership ---- */
+    .membership {
+      color: #fff;
+      text-align: left;
+      margin-top: 40px;
+    }
+
+    .membership h2 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .membership p {
+      margin-bottom: 20px;
+
+    }
+
+    .membership button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px 25px 25px 0;
+      background: #fff;
+      color: darkmagenta;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .membership button:hover {
+      transform: scale(1.2);
+    }
+    /*مش عارفة احرك الزرار ع اليمين*/
+    /*endMembership*/
+    
